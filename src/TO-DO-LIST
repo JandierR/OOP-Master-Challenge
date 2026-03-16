@@ -1,0 +1,19 @@
+"First" +DONE+
+I need to fix when I say no for the first topping,
+
+so it doesn't ask again for the second and third topping,
+
+"Second" +DONE+
+And I also need to fix the white space from the order list when I say no to a topping.
+
+That remaining space is the one where the toppings declared as no should go
+
+"Third" +DONE+
+I need to add the deluxe meal. That deluxe burger should be add as
+ a option between the deluxe burger or selecting your own menu order
+
+ "Fourth" +DONE+
+  I need to add the drink size,it can be small, medium or large. Each size needs a price
+
+"FIFTH"
+Add the 5 toppings selection to deluxe burger
